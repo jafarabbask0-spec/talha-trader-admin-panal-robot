@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADNMIN PANEL TALHA TRADER
+</title>
+    <style>
+        body { background-color: #121212; color: white; font-family: sans-serif; display: flex; justify-content: center; padding: 20px; }
+        .container { background: #1e1e1e; padding: 20px; border-radius: 10px; width: 100%; max-width: 400px; border: 1px solid #333; }
+        h2 { margin-top: 0; font-size: 20px; color: #fff; }
+        input { width: 92%; padding: 12px; margin: 10px 0; background: #2a2a2a; border: 1px solid #444; color: white; border-radius: 5px; }
+        button { width: 100%; padding: 12px; background: #4CAF50; border: none; color: white; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #45a049; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>ADNMIN PANEL TALHA TRADER</h2>
+    
+    <input type="text" id="userCode" placeholder="Code">
+    
+    <input type="text" id="userName" placeholder="Name">
+    
+    <button onclick="handleUpload()">UPLOAD</button>
+</div>
+
+<script>
+    function handleUpload() {
+        const code = document.getElementById('userCode').value;
+        const name = document.getElementById('userName').value;
+        
+        if(code && name) {
+            alert("Data Uploaded: " + name);
+            // In the future, this is where your Bot connection code will go
+        } else {
+            alert("Please fill both fields!");
+        }
+    }
+</script>
+
+</body>
+</html>
